@@ -9,6 +9,10 @@ target/
 Windows/src-tauri/target/
 *.rs.bk
 
+# Release outputs
+release/
+release-artifacts/
+
 # Logs & OS
 *.log
 .DS_Store
